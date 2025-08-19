@@ -19,6 +19,61 @@
 *.tar.gz
 *.rar
 
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapperDownloader.java
+
+# Gradle (на випадок наявності)
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ОС
+.DS_Store
+Thumbs.db
+
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+server/
+run/
+plugins/
+logs/
+crash-reports/
+world/
+world_nether/
+world_the_end/
+bukkit.yml
+spigot.yml
+paper.yml
+eula.txt
+server.properties
+ops.json
+whitelist.json
+usercache.json
